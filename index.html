@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday ❤️</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- MUSIC BUTTON -->
+<button id="musicBtn">🎵 Play Music</button>
+<audio id="bgMusic" loop>
+  <source src="music/song.mp3.m4a" type="audio/mpeg">
+</audio>
+
+<!-- HERO -->
+<section class="hero">
+  <h1 class="fade">Happy Birthday Betu ❤️</h1>
+  <p class="fade delay">You are my everything Betu ✨</p>
+  <button onclick="openLetter()">Open Your Surprise 💌</button>
+</section>
+
+<!-- SLIDESHOW -->
+<section class="gallery">
+  <h2>Our Memories 📸</h2>
+  <div class="slider">
+    <img src="images/photo1.jpg.jpeg" class="slide active">
+    <img src="images/photo2.jpg.jpeg" class="slide">
+    <img src="images/photo3.jpg.jpeg" class="slide">
+    <img src="images/photo4.jpg.jpeg" class="slide">
+    <img src="images/photo5.jpg.jpeg" class="slide">
+  </div>
+</section>
+
+<!-- LOVE LETTER POPUP -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span onclick="closeLetter()">✖</span>
+    <h2>For You ❤️</h2>
+    <p>
+      You are the best thing that ever happened to me...  
+      I promise to always stay with you 💖
+      I know I am not perfect for you but I will be there for you forever whenever you need me.
+      It really hurts me that you are suffocating for me so that I am going far far away from you as your gift on this special day I promise you will never find me near you stay safe make yourself and your family proud....
+      Sorry for calling you betu this is the last time from today I will call you by youur name. Scroll down for our beautiful memories which will be there forever.
+    </p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
